@@ -1,0 +1,59 @@
+# ===========================
+# Node.js / Express Backend
+# ===========================
+
+# Dependências
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# Build
+dist/
+build/
+
+# Ambiente
+.env
+.env.local
+.env.*.local
+
+# Logs
+logs/
+*.log
+*.log.*
+npm-debug.log*
+yarn-debug.log*
+debug.log
+
+# Sistema
+.DS_Store
+Thumbs.db
+
+# Editor
+.vscode/
+.idea/
+
+# Cache
+.cache/
+.tmp/
+temp/
+tmp/
+
+# Dump do Mongo
+*.bson
+*.bak
+*.mongo
+
+# Arquivos do sistema operacional
+ehthumbs.db
+Icon?
+desktop.ini
+
+# PM2 logs
+.pids
+*.pid
+*.seed
+
+# Testes
+cover
